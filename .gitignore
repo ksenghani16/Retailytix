@@ -1,0 +1,35 @@
+# Videos
+output/*.mp4
+output/*.avi
+
+# Large model
+output/retail_model.pkl
+output/*.pkl
+
+# HTML dashboard (has base64 videos embedded = huge)
+output/retailytics_FINAL.html
+output/retailix_FINAL.html
+
+# FFmpeg binaries
+output/ffmpeg.exe
+output/ffplay.exe
+output/ffprobe.exe
+output/avcodec-62.dll
+output/avdevice-62.dll
+output/avfilter-11.dll
+output/avformat-62.dll
+output/avutil-60.dll
+output/swresample-6.dll
+output/swscale-9.dll
+
+# Python cache
+__pycache__/
+*.pyc
+
+# YOLO model
+yolov8n.pt
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
