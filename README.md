@@ -12,7 +12,7 @@ Built for **Smart IT for Mobility**, Retailytix combines computer vision, classi
 
 Add the project walkthrough here:
 
-[Watch the Retailytix demo](YOUR_DEMO_VIDEO_URL)
+[Watch the Retailytix demo]([YOUR_DEMO_VIDEO_URL](https://drive.google.com/file/d/1S5mzj0mYeUaHcOm9bxQtCy0LlRVfJr2Q/view?usp=sharing))
 
 The demo can showcase the complete flow: two CCTV feeds, YOLOv8 detections, queue and heatmap analysis, ML predictions, generated alerts, and the dashboard view.
 
