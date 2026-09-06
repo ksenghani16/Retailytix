@@ -10,8 +10,6 @@ Built for **Smart IT for Mobility**, Retailytix combines computer vision, classi
 
 ## Demo
 
-Add the project walkthrough here:
-
 [Watch the Retailytix demo](https://drive.google.com/file/d/1S5mzj0mYeUaHcOm9bxQtCy0LlRVfJr2Q/view?usp=sharing)
 
 The demo can showcase the complete flow: two CCTV feeds, YOLOv8 detections, queue and heatmap analysis, ML predictions, generated alerts, and the dashboard view.
@@ -53,6 +51,8 @@ Store teams often have cameras but limited time to interpret them. Retailytix ac
 - CSV reports for downstream dashboard and analysis workflows
 
 ## Architecture
+<img width="431" height="338" alt="image" src="https://github.com/user-attachments/assets/01508b67-94aa-4ff8-94fb-2e81cc18badb" />
+
 
 ```mermaid
 flowchart LR
