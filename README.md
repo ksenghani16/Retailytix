@@ -192,6 +192,3 @@ Retailytix is designed for aggregate store operations analytics. Use appropriate
 - Add automated tests and reproducible evaluation datasets
 - Support live camera streams alongside uploaded video
 
-## Author
-
-**Khushi Senghani** · Retailytix, 2025–2026
